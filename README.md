@@ -2,6 +2,8 @@
 
 **Orquestração de tarefas e acompanhamento de equipes de IA, com servidor Node/Express e interface React.** Edição pública de desenvolvimento e auto-hospedagem da [LOFRANO TECNOLOGIA](https://lofranotecnologia.com.br).
 
+[Veja como o projeto organiza tarefas e agentes na LOFRANO Tecnologia](https://lofranotecnologia.com.br/projetos/nexus-orchestrator/)
+
 O projeto reúne tarefas, salas, filas e integrações opcionais com executores. A interface de escritório permite visualizar o trabalho; um modo separado acompanha uma frota externa apenas para leitura. A existência de um agente na tela não comprova que um modelo foi chamado ou que uma entrega foi publicada.
 
 ## Escolha como usar
